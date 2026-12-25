@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Level 2 | Scanity</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="zive.css?v=8">
+  <script type="module" src="gaussian.js?v=1"></script>
+</head>
+<body>
+  <div class="hand" id="hand"></div>
+  <aside class="panel" id="panel" aria-label="Ovládání místnosti">
+    <div class="panel-head">
+      <span class="brand"><img src="assets/scanity_logo.svg" width="31" height="54" alt=""><span>Scanity</span></span>
+      <button type="button" class="fold" id="fold" aria-controls="panelBody" aria-expanded="true" aria-label="Zobrazit nebo skrýt ovládání"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+    </div>
+    <div class="panel-body" id="panelBody">
+      <div class="group rooms"><h2 class="label">Místnost</h2><div class="chips" id="rooms"></div></div>
+      <div class="group"><h2 class="label">Zobrazení</h2><div class="chips" id="levels"></div><p class="hint">Fotorealistický obraz místnosti. Denní dobu, barvy a nábytek jde měnit v Levelu 1.</p></div>
+      <div class="group"><h2 class="label">Pohledy</h2><div class="chips" id="views"></div></div>
+    </div>
+  </aside>
+  <p class="keys"><b>Tažení</b> rozhlížení · <b>WASD</b> chůze · <b>Shift</b> rychleji</p>
+  <div class="pad" id="pad" hidden aria-label="Chůze"><i id="knob"></i></div>
+  <div class="start" id="start">
+    <div class="card" role="status" aria-live="polite">
+      <p class="lhead">Načítám místnost</p>
+      <p class="lname" id="lname"></p>
+      <div class="load"><i id="bar"></i></div>
+      <p class="ltxt" id="ltxt"></p>
+    </div>
+  </div>
+</body>
+</html>

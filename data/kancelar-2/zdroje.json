@@ -1,0 +1,23 @@
+{
+ "poznamka": "Objekty převzaté z knihoven 3D modelů a jejich licence.",
+ "zdroje": [
+  {
+   "label": "guitar_01",
+   "title": "Akustická kytara",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "decor_guitar_a01",
+   "autor": "nvidia",
+   "licence": "CC-BY-4.0",
+   "odkaz": "https://huggingface.co/datasets/nvidia/simready-assets/blob/21b045a878e13d4ca922f0f8ebc2ff1e84bb06d4/decor_guitar_a01/simready_usd/sm_decor_guitar_a01_01.usda"
+  },
+  {
+   "label": "soap_bottle_01",
+   "title": "Černý dávkovač mýdla",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "cleaning_soapDispenser_a01",
+   "autor": "nvidia",
+   "licence": "CC-BY-4.0",
+   "odkaz": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/cleaning_soapDispenser_a01/simready_usd/sm_cleaning_soapDispenser_a01_01.usd"
+  }
+ ]
+}

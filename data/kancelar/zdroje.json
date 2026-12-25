@@ -1,0 +1,149 @@
+{
+ "poznamka": "Objekty převzaté z knihoven 3D modelů a jejich licence.",
+ "zdroje": [
+  {
+   "label": "jar_01",
+   "title": "Bílá dóza s modrým obsahem",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "kitchenware_shaker_a01",
+   "autor": "nvidia",
+   "licence": "CC-BY-4.0",
+   "odkaz": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/kitchenware_shaker_a01/simready_usd/sm_kitchenware_shaker_a01_01.usd"
+  },
+  {
+   "label": "shoes_01",
+   "title": "Bílé pantofle",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "clogs_hospital_a01",
+   "autor": "nvidia",
+   "licence": "CC-BY-4.0",
+   "odkaz": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/clogs_hospital_a01/simready_usd/sm_clogs_hospital_a01_01.usd"
+  },
+  {
+   "label": "bowl_01",
+   "title": "Černošedá miska",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "D00800",
+   "autor": "PalatialSim",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library/blob/69a87329036cec0440403351c12230970c4e67d8/D00800/simready_usd/D00800.usd"
+  },
+  {
+   "label": "shoes_02",
+   "title": "Fialové pantofle",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "clogs_hospital_a01",
+   "autor": "nvidia",
+   "licence": "CC-BY-4.0",
+   "odkaz": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/clogs_hospital_a01/simready_usd/sm_clogs_hospital_a01_01.usd"
+  },
+  {
+   "label": "mug_01",
+   "title": "Hnědý skleněný hrnek",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "D00400",
+   "autor": "PalatialSim",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library/blob/69a87329036cec0440403351c12230970c4e67d8/D00400/simready_usd/D00400.usd"
+  },
+  {
+   "label": "bottle_01",
+   "title": "Láhev vína",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "D00941",
+   "autor": "PalatialSim",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library/blob/69a87329036cec0440403351c12230970c4e67d8/D00941/simready_usd/D00941.usd"
+  },
+  {
+   "label": "candle_01",
+   "title": "Malý bílý kelímek",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "D00732",
+   "autor": "PalatialSim",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library/blob/69a87329036cec0440403351c12230970c4e67d8/D00732/simready_usd/D00732.usd"
+  },
+  {
+   "label": "plant_pot_01",
+   "title": "Malý sukulent v květináči",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "potted_succulent",
+   "autor": "M-XR",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/M-XR/marso-simready/blob/0bf9664adf0f7fdaace26c3e36a518eaac16fc38/potted_succulent/usd/potted_succulent.usda"
+  },
+  {
+   "label": "tangerine_01",
+   "title": "Mandarinka",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "D00659",
+   "autor": "PalatialSim",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library/blob/69a87329036cec0440403351c12230970c4e67d8/D00659/simready_usd/D00659.usd"
+  },
+  {
+   "label": "bottle_02",
+   "title": "Modrá láhev ginu",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "D00340",
+   "autor": "PalatialSim",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library/blob/69a87329036cec0440403351c12230970c4e67d8/D00340/simready_usd/D00340.usd"
+  },
+  {
+   "label": "cup_01",
+   "title": "Modrý plastový kelímek",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "D00470",
+   "autor": "PalatialSim",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library/blob/69a87329036cec0440403351c12230970c4e67d8/D00470/simready_usd/D00470.usd"
+  },
+  {
+   "label": "paper_towel_01",
+   "title": "Papírové utěrky",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "consumable_paperTowel_roll_a01",
+   "autor": "nvidia",
+   "licence": "CC-BY-4.0",
+   "odkaz": "https://huggingface.co/datasets/nvidia/simready-assets/blob/653d91e182011f357cf1644013cc94ddf194d349/consumable_paperTowel_roll_a01/simready_usd/sm_consumable_paperTowel_roll_a01_01.usd"
+  },
+  {
+   "label": "paper_01",
+   "title": "Papíry na stole 1",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "legal_document_cd382d74",
+   "autor": "physicl",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/physicl/simready-assets/blob/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/legal_document_cd382d74/usd/legal_document_cd382d74.usda"
+  },
+  {
+   "label": "glass_01",
+   "title": "Sklenice na jednacím stole",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "drinking_glass",
+   "autor": "ForgeCAD",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/ForgeCAD/simready-assets/blob/0573053fa2c9174ca2a4678a462ec4dfd3035d59/drinking_glass/simready_usd/drinking_glass.usda"
+  },
+  {
+   "label": "glass_02",
+   "title": "Sklenice na pracovním stole",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "dirty_glasses_0bfc2338",
+   "autor": "physicl",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/physicl/simready-assets/blob/7f093aba7523e6f727e4c4a9048ff14a9c9657bd/dirty_glasses_0bfc2338/usd/dirty_glasses_0bfc2338.usda"
+  },
+  {
+   "label": "glass_03",
+   "title": "Sklenice s vodou",
+   "knihovna": "NVIDIA SimReady",
+   "nazev": "D00230",
+   "autor": "PalatialSim",
+   "licence": "cc-by-4.0",
+   "odkaz": "https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library/blob/69a87329036cec0440403351c12230970c4e67d8/D00230/simready_usd/D00230.usd"
+  }
+ ]
+}

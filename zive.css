@@ -1,0 +1,32 @@
+.fold { display: grid; }
+.hand { position: fixed; inset: 0; touch-action: none; cursor: grab; }
+.hand:active { cursor: grabbing; }
+.panel.closed { padding-bottom: 14px; }
+.panel.closed .panel-body { display: none; }
+.panel.closed .fold svg { transform: rotate(180deg); }
+.sel h2 { margin: 0; font-size: 17px; font-weight: 600; }
+.hint { margin: 0; color: var(--ink-soft); font-size: 13px; }
+#sel, #lampS, #timeS { display: flex; flex-direction: column; gap: 10px; }
+#sel:empty { display: none; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--white); border-color: var(--ink); }
+.sw { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.sw button { min-width: 0; overflow-wrap: anywhere; }
+.sw button { display: flex; flex-direction: column; gap: 5px; padding: 5px; border: 1px solid var(--line); border-radius: 12px; background: color-mix(in srgb, var(--white) 55%, transparent); font-size: 12px; font-weight: 600; line-height: 1.25; text-align: left; }
+.sw i { display: block; width: 100%; height: 42px; border-radius: 8px; }
+.sw button[aria-pressed="true"] { outline: 2px solid var(--blue); outline-offset: 1px; }
+.sl { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; font-size: 13px; font-weight: 600; }
+.sl output { color: var(--muted); font-variant-numeric: tabular-nums; }
+.sl input { grid-column: 1 / -1; width: 100%; min-height: 28px; margin: 0; accent-color: var(--blue); }
+.pad { position: fixed; z-index: 2; left: calc(22px + env(safe-area-inset-left)); bottom: calc(26px + env(safe-area-inset-bottom)); width: 124px; height: 124px; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--white) 75%, transparent); background: color-mix(in srgb, var(--ink) 16%, transparent); touch-action: none; display: grid; place-items: center; }
+.pad i { width: 52px; height: 52px; border-radius: 50%; background: color-mix(in srgb, var(--white) 88%, transparent); box-shadow: 0 4px 12px #0003; }
+body { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+@media (max-width: 640px) { .panel { left: 10px; right: 10px; width: auto; max-height: 56dvh; top: calc(10px + env(safe-area-inset-top)); } .chips button, .chip { min-height: 40px; } }
+@media (max-height: 520px) { .panel { width: 330px; right: auto; max-height: calc(100dvh - 20px); } .panel:not(.closed) ~ .pad { display: none; } }
+.app .rooms, .app .brand, .app-title { display: none; }
+.app .app-title { display: block; margin-right: auto; font-size: 15px; font-weight: 600; }
+.sw { max-height: 330px; overflow: hidden auto; padding: 2px; scrollbar-width: thin; }
+.panel-body { overflow-x: hidden; }
+.own { display: flex; flex-direction: column; gap: 5px; padding: 5px; border: 1px solid var(--line); border-radius: 12px; font-size: 12px; font-weight: 600; line-height: 1.25; cursor: pointer; }
+.own input { box-sizing: border-box; width: 100%; min-width: 0; height: 42px; padding: 0; border: 0; border-radius: 8px; background: none; cursor: pointer; }
+.own.on { outline: 2px solid var(--blue); outline-offset: 1px; }
+.panel .chip { max-width: 100%; white-space: normal; text-align: left; }

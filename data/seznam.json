@@ -1,0 +1,27 @@
+[
+ {
+  "id": "kancelar",
+  "name": "Kancelář 1",
+  "credits": true,
+  "v": 1798206780
+ },
+ {
+  "id": "kancelar-2",
+  "name": "Kancelář 2",
+  "credits": true,
+  "v": 1798206780
+ },
+ {
+  "id": "dilna",
+  "name": "Dílna",
+  "credits": false,
+  "v": 1798206780
+ },
+ {
+  "id": "byt",
+  "name": "Byt",
+  "credits": false,
+  "v": 1798206780,
+  "splat": 26477900
+ }
+]

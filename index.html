@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Design studio | Scanity</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="zive.css?v=8">
+  <link rel="stylesheet" href="studio.css?v=2">
+  <script type="module" src="app.js?v=18"></script>
+</head>
+<body class="studio">
+  <aside class="panel" id="panel" aria-label="Design studio">
+    <div class="panel-head">
+      <span class="brand"><img src="assets/scanity_logo.svg" width="31" height="54" alt=""><span>Scanity</span></span>
+      <span class="app-title">Design studio</span>
+      <button type="button" class="fold" id="fold" aria-controls="panelBody" aria-expanded="true" aria-label="Zobrazit nebo skrýt ovládání"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+    </div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Design studio"></div>
+    <div class="panel-body" id="panelBody">
+      <section class="page" id="t-mistnost" role="tabpanel" aria-labelledby="tab-mistnost">
+        <div class="group rooms"><h2 class="label">Místnost</h2><div class="chips" id="rooms"></div></div>
+        <div class="group" id="levelG" hidden><h2 class="label">Zobrazení</h2><div class="chips" id="levels"></div></div>
+        <div class="group"><h2 class="label">Denní doba</h2><div class="chips" id="time"></div><div id="timeS"></div></div>
+        <div class="group"><h2 class="label">Svítidla</h2><div class="chips" id="lamp"></div><div id="lampS"></div></div>
+        <div class="group"><h2 class="label">Pohledy</h2><div class="chips" id="views"></div></div>
+        <div class="group"><h2 class="label">Vzhled obrazu</h2><div class="chips" id="photo"></div></div>
+        <div class="group"><h2 class="label">Kvalita</h2><div class="chips" id="qual"></div><p class="hint" id="fps"></p></div>
+        <details class="credits" id="credits" hidden><summary>Autoři převzatých předmětů</summary><ul id="creditsL"></ul></details>
+      </section>
+      <section class="page" id="t-upravit" role="tabpanel" aria-labelledby="tab-upravit" hidden>
+        <div class="group sel"><div class="sel-h"><h2 id="selT">Připravuji místnost…</h2><button type="button" class="x2" id="unsel" aria-label="Zrušit výběr" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div id="sel"></div></div>
+        <div id="lists" hidden>
+          <div class="group"><h2 class="label">Přichytávání</h2><div id="magnetG" class="sub"></div></div>
+          <div class="group" id="doors" hidden><h2 class="label">Dveře a skříňky</h2><div class="chips" id="doorsC"></div></div>
+          <div class="group"><h2 class="label" id="where" hidden></h2><div class="chips" id="surf"></div></div>
+          <div class="group"><h2 class="label" id="thingsT" hidden>Vybavení</h2><div class="chips" id="things"></div></div>
+        </div>
+      </section>
+      <section class="page" id="t-pudorys" role="tabpanel" aria-labelledby="tab-pudorys" hidden></section>
+      <section class="page" id="t-katalog" role="tabpanel" aria-labelledby="tab-katalog" hidden></section>
+      <section class="page" id="t-vypocet" role="tabpanel" aria-labelledby="tab-vypocet" hidden></section>
+      <section class="page" id="t-snimek" aria-label="Snímek" hidden></section>
+      <section class="page" id="t-navrh" role="tabpanel" aria-labelledby="tab-navrh" hidden></section>
+    </div>
+  </aside>
+  <span class="brand brand-top"><img src="assets/scanity_logo.svg" width="31" height="54" alt=""><span>Scanity</span></span>
+  <div class="bar2" id="tools" role="toolbar" aria-label="Návrh" hidden>
+    <button type="button" id="undo" title="Zpět (Ctrl+Z)" aria-label="Zpět" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5 3 10l5 5M3 10h11a6 6 0 0 1 6 6v3"/></svg></button>
+    <button type="button" id="redo" title="Znovu (Ctrl+Y)" aria-label="Znovu" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 5 5 5-5 5M21 10H10a6 6 0 0 0-6 6v3"/></svg></button>
+    <button type="button" id="was" title="Podržením ukážeš původní stav" aria-label="Podržením ukázat původní stav" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+    <button type="button" id="tape" title="Metr" aria-label="Metr" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21ZM7 13l2 2M10 10l2 2M13 7l2 2"/></svg></button>
+    <button type="button" id="magnet" title="Přichytávání (M)" aria-label="Přichytávání" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v8a7 7 0 0 0 14 0V3h-4v8a3 3 0 0 1-6 0V3H5ZM5 7h4M15 7h4"/></svg></button>
+    <button type="button" id="snap" title="Snímek" aria-label="Snímek" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg></button>
+  </div>
+  <p class="keys"><b>Tažení</b> rozhlížení · <b>WASD</b> chůze · <b>Klik</b> výběr · <b>Dvojklik</b> otevřít</p>
+  <div class="pad" id="pad" hidden aria-label="Chůze"><i id="knob"></i></div>
+  <p class="toast2" id="toast" role="status" aria-live="polite" hidden></p>
+  <div class="start" id="start">
+    <div class="card" role="status" aria-live="polite">
+      <p class="lhead">Načítám místnost</p>
+      <p class="lname" id="lname"></p>
+      <div class="load"><i id="bar"></i></div>
+      <p class="ltxt" id="ltxt"></p>
+    </div>
+  </div>
+</body>
+</html>
