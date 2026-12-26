@@ -54,7 +54,7 @@ views(0); try { const p = JSON.parse(sessionStorage.getItem(PLACE)); if (p?.id =
 const fov = () => (innerWidth < innerHeight ? 80 : 70), most = () => Math.min(devicePixelRatio || 1, 2, Math.sqrt((touch ? 3e6 : 6e6) / (innerWidth * innerHeight))); // as sharp as the screen, within reason
 const el = document.createElement('scanity-model'); el.className = 'scan'; el.setAttribute('loading', 'manual'); el.setAttribute('src', dir + 'gaussian.sog' + ver);
 el.transform = { rotation: [[-1, 0, 0], [0, 0, -1], [0, -1, 0]] }; el.orbit.fov = fov(); el.orbit.idleDelay = 1e12; el.settings = { background: { color: [0.2, 0.21, 0.23] } };
-let ratio = Math.min(most(), touch ? 1.2 : 1.5), shown = 0, calm = 0, last = '', t0 = 0; const slow = []; el.maxPixelRatio = ratio;
+let ratio = Math.min(most(), touch ? 1.2 : 1.5), shown = 0, calm = 0, last = '', t0 = 0, here = false; const slow = []; el.maxPixelRatio = ratio;
 function sharp(r) { const d = el._app.graphicsDevice; if (Math.abs(r - shown) < 0.02) return; shown = r; d.maxPixelRatio = r; el._app.resizeCanvas(Math.max(1, el.clientWidth), Math.max(1, el.clientHeight)); }
 el._update = (dt) => { // this page's eye instead of the component's own
   const c = el._camera; if (!c) return; const now = performance.now(), ms = now - t0; t0 = now; walk(Math.min(0.05, dt));
@@ -64,9 +64,9 @@ el._update = (dt) => { // this page's eye instead of the component's own
   }
   sharp(calm > 14 ? most() : Math.min(ratio, most())); // standing still: the sharpest
   c.setPosition(...cam); c.setEulerAngles(pitch * 180 / Math.PI, yaw * 180 / Math.PI, 0); c.camera.fov = fov();
-  if (calm > 90) el.setActive(false); // nothing moves: nothing is drawn
+  if (here && calm > 90) el.setActive(false); // nothing moves: nothing is drawn (while the scan is still coming, drawing goes on: stopped before it came, the page stayed grey until the first move)
 };
 setInterval(() => { if (el._active === false && ([...cam, yaw, pitch, innerWidth, innerHeight].map((v) => v.toFixed(4)).join() !== last || pad.x || pad.y || Object.values(keys).some(Boolean))) { calm = 0; t0 = performance.now(); el.setActive(true); } }, 30);
 document.body.prepend(el); const mb = (v) => (v / 1048576).toFixed(0); el.addEventListener('progress', (e) => say(`Stahuji ${mb(e.detail * entry.splat)} z ${mb(entry.splat)} MB…`, 0.05 + 0.9 * e.detail));
-await el.load().catch((e) => fail('Level 2 se nepodařilo spustit: ' + e.message)); say('', 1); $('start').hidden = true;
+await el.load().catch((e) => fail('Level 2 se nepodařilo spustit: ' + e.message)); el._app.systems.gsplat.on('frame:request', () => el.redraw()); here = true; calm = 0; say('', 1); $('start').hidden = true;
 window.level2 = { cam, el, views, get yaw() { return yaw; }, set yaw(v) { yaw = v; }, get pitch() { return pitch; }, set pitch(v) { pitch = v; }, get ratio() { return shown; } };
